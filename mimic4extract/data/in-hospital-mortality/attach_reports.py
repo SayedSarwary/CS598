@@ -153,19 +153,29 @@ def main():
         json.dump(summary, f, indent=2)
 
     if args.embed:
-        # gather unique non-empty reports
-        all_reports = list(set([t for t in lookup.values() if t and len(t)>0]))
-        print(f"Computing BERT embeddings for {len(all_reports)} unique reports (this may be slow)...")
-        ids, embs = compute_bert_embeddings(all_reports)
+        # gather only reports that matched any CSV row
+        matched_reports = set()
+        for k, v in summary.items():
+            out_csv = v["out_csv"]
+            if not os.path.exists(out_csv):
+                continue
+            with open(out_csv, newline='', encoding='utf-8') as f:
+                reader = csv.reader(f)
+                for row in reader:
+                    if len(row) > 1 and row[-1].strip():
+                        matched_reports.add(row[-1].strip())
+
+        matched_reports = list(matched_reports)
+        print(f"Computing BERT embeddings for {len(matched_reports)} matched reports (much faster)...")
+        ids, embs = compute_bert_embeddings(matched_reports)
         if ids is not None:
             import numpy as np
             np.save(os.path.join(args.out_dir, "report_embeddings.npy"), np.array(embs))
-            with open(os.path.join(args.out_dir, "report_texts.json"), "w") as f:
-                json.dump(all_reports, f)
+            with open(os.path.join(args.out_dir, "report_texts.json"), "w", encoding="utf-8") as f:
+                json.dump(matched_reports, f)
             print("Saved embeddings and texts.")
 
     print("Done. Check unmatched.log for rows with no matched report.")
 
 if __name__ == "__main__":
     main()
-

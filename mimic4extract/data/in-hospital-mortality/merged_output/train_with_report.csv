@@ -1,0 +1,294 @@
+stay,period_length,stay_id,y_true,
+10005909_episode1_timeseries.csv,0,36496303,0,
+10014078_episode1_timeseries.csv,0,38907302,0,"FINAL REPORT
+ HISTORY:  Seizures, question interval change.
+ 
+ CHEST, SINGLE AP PORTABLE VIEW.
+ 
+ An ET tube is present, tip approximately 3.7 cm above the carina.  A right IJ
+ central line is present, tip near SVC/RA junction.  An NG tube is present, tip
+ extending beneath the diaphragm, off the film.  
+ 
+ There is probable cardiomegaly, though the cardiomediastinal silhouette is
+ unchanged.  There is possible mild vascular plethora, but no overt CHF.  There
+ is minimal atelectasis at the left lung base.  Again seen is density seen
+ along the right sixth rib laterally, ? callus about a rib fracture.
+ 
+ IMPRESSION:  Essentially unchanged compared with ___ at 9:19 a.m."
+10023771_episode1_timeseries.csv,0,33177122,0,
+10039708_episode1_timeseries.csv,0,33281088,0,"FINAL REPORT
+ EXAMINATION:  CHEST (PORTABLE AP)
+ 
+ INDICATION:  ___ year old woman with pulmonary edema, altered mental status  //
+ interval change      interval change
+ 
+ COMPARISON:  Prior chest radiographs ___ through ___.
+ 
+ IMPRESSION: 
+ 
+ Severe bilateral perihilar pulmonary edema has not improved.  Pleural
+ effusions are presumed, but not large.  Heart size normal.  Feeding tube
+ passes into the stomach and out of view.  Right jugular and right PICC lines
+ both end in the upper right atrium and would need to be withdrawn 2.0 cm for
+ repositioning in the low SVC, if desired."
+10016742_episode2_timeseries.csv,0,32314488,0,"FINAL REPORT
+ EXAMINATION:  CHEST (PORTABLE AP)
+ 
+ INDICATION:  ___ year old woman with ALS with trach in place admitted with VAP.
+ // Please assess for interval change      Please assess for interval change
+ 
+ IMPRESSION: 
+ 
+ Compared to chest radiographs ___ through ___.
+ 
+ Large region of consolidation base the right lung could be pneumonia, probably
+ worse today than on ___.  There could be accompanying pleural effusion,
+ even moderate in size.  Borderline cardiomegaly stable.  No pulmonary edema. 
+ No left pleural abnormality.
+ 
+ Tracheostomy tube in standard placement"
+10037975_episode1_timeseries.csv,0,39061571,1,
+10035631_episode1_timeseries.csv,0,30932571,1,"FINAL REPORT
+ HISTORY:  Neutropenic fever.
+ 
+ FINDINGS:  No previous images.  The heart is within normal limits.  There is
+ no evidence of vascular congestion or pleural effusion.  Specifically, no
+ evidence of acute focal pneumonia.
+ 
+ Right IJ catheter tip extends to lower portion of the SVC."
+10004733_episode1_timeseries.csv,0,39635619,0,
+10016742_episode1_timeseries.csv,0,37057036,0,"FINAL REPORT
+ EXAMINATION:  CHEST (PORTABLE AP)
+ 
+ INDICATION:  ___ year old woman with ALS with trach in place admitted with VAP.
+ // Please assess for interval change      Please assess for interval change
+ 
+ IMPRESSION: 
+ 
+ Compared to chest radiographs ___ through ___.
+ 
+ Large region of consolidation base the right lung could be pneumonia, probably
+ worse today than on ___.  There could be accompanying pleural effusion,
+ even moderate in size.  Borderline cardiomegaly stable.  No pulmonary edema. 
+ No left pleural abnormality.
+ 
+ Tracheostomy tube in standard placement"
+10008454_episode1_timeseries.csv,0,31959184,0,
+10005817_episode1_timeseries.csv,0,32604416,0,
+10018081_episode2_timeseries.csv,0,38333427,0,"FINAL REPORT
+ EXAMINATION:
+ Chest:  Frontal and lateral views
+ 
+ INDICATION:  History: ___M with oxygen requirement, crackles at bases  //
+ ?pulmonary edema, pna
+ 
+ TECHNIQUE:  Chest Frontal and Lateral
+ 
+ COMPARISON:  ___
+ 
+ FINDINGS: 
+ 
+ Left-sided PICC is again seen, terminating in the mid SVC. The cardiac
+ silhouette remains moderate to severely enlarged. Bibasilar opacities have
+ increased in there is now a blunting of the costophrenic angles. Findings are
+ consistent with small to moderate bilateral pleural effusions with overlying
+ atelectasis, underlying consolidation due to pneumonia is not excluded. There
+ is moderate pulmonary edema.  No pneumothorax.
+ 
+ IMPRESSION: 
+ 
+ Bilateral pleural effusions, pulmonary edema, and marked enlargement of the
+ cardiac silhouette suggest CHF, however underlying consolidation due to
+ pneumonia at the lung bases not excluded in the appropriate clinical setting."
+10037861_episode1_timeseries.csv,0,34531557,1,
+10025612_episode1_timeseries.csv,0,32587226,0,
+10020306_episode1_timeseries.csv,0,38540883,0,"FINAL REPORT
+ EXAMINATION:  CHEST (PA AND LAT)
+ 
+ INDICATION:  ___ year old woman with hx of positive PPD needs screening chest
+ xray for active tb for work  // ___ year old woman with hx of positive PPD
+ needs screening chest xray for active tb for work
+ 
+ FINDINGS: 
+ 
+ As compared to ___ radiograph, marked elevation of the right
+ hemidiaphragm has slightly increased in severity, with persistent adjacent
+ linear atelectasis or scarring. Lungs are otherwise clear, and
+ cardiomediastinal contours are stable in appearance. No pleural effusion.
+ 
+ 
+ IMPRESSION: 
+ 
+ No radiographic evidence of active or latent pulmonary tuberculosis infection.
+ 
+ Chronic elevation of right hemidiaphragm."
+10032725_episode1_timeseries.csv,0,30101877,0,"FINAL REPORT
+ AP CHEST 10:17 A.M. ___
+ 
+ HISTORY:  Intubated ___-year-old woman.  Check tube placement.
+ 
+ IMPRESSION:  AP chest compared to ___:
+ 
+ Tip of the endotracheal tube at the upper margin of the clavicles is no less
+ than 45 mm from the carina.  Care should be taken that the tube does not
+ withdraw any further.  Lungs are clear.  Cardiomediastinal and hilar
+ silhouettes and pleural surfaces are normal."
+10007058_episode1_timeseries.csv,0,32506122,0,"FINAL REPORT
+ EXAMINATION:  CHEST (PORTABLE AP)
+ 
+ INDICATION:  ___ year old man with aortic dissection, chest pain  // evaluate
+ for acute process      evaluate for acute process
+ 
+ COMPARISON:  There no prior chest radiographs available.
+ 
+ IMPRESSION: 
+ 
+ Lungs are fully expanded and clear.  Cardiomediastinal and hilar silhouettes
+ and pleural surfaces are normal."
+10012552_episode1_timeseries.csv,0,33383124,0,
+10009628_episode1_timeseries.csv,0,35258379,0,
+10024043_episode1_timeseries.csv,0,32374504,0,
+10012853_episode1_timeseries.csv,0,31338022,0,"FINAL REPORT
+ EXAMINATION:  CHEST (PORTABLE AP)
+ 
+ INDICATION:  ___ year old woman with volume overload and continues to be short
+ of breath  // Evaluate for effusion or edema
+ 
+ TECHNIQUE:  Portable chest
+ 
+ COMPARISON:  ___.
+ 
+ FINDINGS: 
+ 
+ There is volume loss/ alveolar infiltrates in the lower lungs but overall the
+ appearance is much improved compared to the study from 2 days ago. There small
+ bilateral pleural effusions that are smaller compared to prior. There
+ continues to be pulmonary vascular redistribution and moderate to severe
+ cardiomegaly
+ 
+ IMPRESSION: 
+ 
+ Improvement in fluid status both pulmonary edema persist."
+10027445_episode1_timeseries.csv,0,34499716,0,
+10007928_episode1_timeseries.csv,0,35128235,0,"WET READ: ___ ___ ___ 1:14 AM
+  Appropriately placed NG tube. 
+ ______________________________________________________________________________
+                                 FINAL REPORT
+ INDICATION:  ___-year-old woman with upper GI bleeding, please assess NG tube
+ placement.
+ 
+ TECHNIQUE:  Single portable radiograph of the chest was obtained.
+ 
+ COMPARISON:  There are no prior studies for comparison available.
+ 
+ FINDINGS:
+ The lung apices are not depicted.  NG tube ends in the gastric antrum in
+ appropriate position.  The lungs are clear, the cardiomediastinal silhouette
+ and hila are normal.  There is no pleural effusion and no pneumothorax.
+ Partially visualized abdomen shows normal bowel gas pattern.
+ 
+ IMPRESSION:
+ Appropriately placed NG tube."
+10040025_episode1_timeseries.csv,0,36107367,0,"FINAL REPORT
+ INDICATION:  Hypertension.
+ 
+ No comparison studies available.
+ 
+ FRONTAL AND LATERAL CHEST RADIOGRAPHS:  The heart size is normal.  The hilar
+ and mediastinal contours are within normal limits.  There is no pneumothorax,
+ focal consolidation, or pleural effusion.
+ 
+ IMPRESSION:  No acute intrathoracic process."
+10018081_episode1_timeseries.csv,0,37293400,0,"FINAL REPORT
+ EXAMINATION:
+ Chest:  Frontal and lateral views
+ 
+ INDICATION:  History: ___M with oxygen requirement, crackles at bases  //
+ ?pulmonary edema, pna
+ 
+ TECHNIQUE:  Chest Frontal and Lateral
+ 
+ COMPARISON:  ___
+ 
+ FINDINGS: 
+ 
+ Left-sided PICC is again seen, terminating in the mid SVC. The cardiac
+ silhouette remains moderate to severely enlarged. Bibasilar opacities have
+ increased in there is now a blunting of the costophrenic angles. Findings are
+ consistent with small to moderate bilateral pleural effusions with overlying
+ atelectasis, underlying consolidation due to pneumonia is not excluded. There
+ is moderate pulmonary edema.  No pneumothorax.
+ 
+ IMPRESSION: 
+ 
+ Bilateral pleural effusions, pulmonary edema, and marked enlargement of the
+ cardiac silhouette suggest CHF, however underlying consolidation due to
+ pneumonia at the lung bases not excluded in the appropriate clinical setting."
+10019172_episode1_timeseries.csv,0,32283063,0,
+10016742_episode3_timeseries.csv,0,30425410,0,"FINAL REPORT
+ EXAMINATION:  CHEST (PORTABLE AP)
+ 
+ INDICATION:  ___ year old woman with ALS with trach in place admitted with VAP.
+ // Please assess for interval change      Please assess for interval change
+ 
+ IMPRESSION: 
+ 
+ Compared to chest radiographs ___ through ___.
+ 
+ Large region of consolidation base the right lung could be pneumonia, probably
+ worse today than on ___.  There could be accompanying pleural effusion,
+ even moderate in size.  Borderline cardiomegaly stable.  No pulmonary edema. 
+ No left pleural abnormality.
+ 
+ Tracheostomy tube in standard placement"
+10007818_episode1_timeseries.csv,0,32359580,1,
+10020944_episode1_timeseries.csv,0,30757476,0,"FINAL REPORT
+ INDICATION:  ___-year-old man status post intubation.  Evaluate for tube
+ placement.
+ 
+ COMPARISON:  None available.
+ 
+ TECHNIQUE:  Portable semi-upright chest radiograph.
+ 
+ FINDINGS:  Assessment is limited due to rightward rotation of the patient. 
+ Allowing for this limitation, there is opacification of the right lower lung,
+ likely due to a combination of atelectasis given volume loss with rightward
+ mediastnal shift to the right and possible pleural effusion.  Small nodular
+ opacities are seen in the aerated portion of the right lung, potentially
+ vessels on end.  The left lung is clear.  There is no left-sided effusion. 
+ There is no evidence of pneumothorax.  Old bilateral rib fractures are
+ identified.
+ 
+ An endotracheal tube is seen ending approximately 4 cm above the carina.  An
+ esophageal tube ends beyond the gastroesophageal junction with the tip out of
+ view.  Artifact from external monitoring and supporting devices is present.
+ 
+ IMPRESSION:
+ 
+ 1.  Right lower lobe consolidation, likely a combination of atelectasis or
+ consolidation with pleural effusion.
+ 
+ 2.  6 mm nodule in the aerated right upper lobe of unclear clinical
+ significance but attention to this area suggested on followup exams.
+ 
+ 3.  Endotracheal and esophageal tubes in appropriate position."
+10022017_episode1_timeseries.csv,0,39497668,0,
+10015931_episode3_timeseries.csv,0,37093652,1,"FINAL REPORT
+ INDICATION:  ___M with CHF, s/p TAVR.  // pulm edema, effusions?
+ 
+ TECHNIQUE:  Chest PA and lateral
+ 
+ COMPARISON:  Chest radiograph from ___
+ 
+ FINDINGS: 
+ 
+ Moderate to large left and small right pleural effusions are increased from
+ ___.  No evidence of pulmonary edema.  Aortic valve replacement and
+ calcified aortic bulb are unchanged.
+ 
+ IMPRESSION: 
+ 
+ Moderate to large left and small right pleural effusions are increased from
+ ___."
+10038081_episode1_timeseries.csv,0,38430513,1,
+10002495_episode1_timeseries.csv,0,36753294,0,

@@ -1,0 +1,172 @@
+stay,period_length,stay_id,y_true,
+10002428_episode1_timeseries.csv,0,34807493,0,"FINAL REPORT
+ PORTABLE CHEST:  ___.
+ 
+ HISTORY:  ___-year-old female with shortness of breath.
+ 
+ FINDINGS:  Single portable view of the chest is compared to previous exam from
+ ___.  Enteric tube is seen with tip off the inferior field of view. 
+ Left PICC is seen; however, tip is not clearly delineated.  Persistent
+ bibasilar effusions and a right pigtail catheter projecting over the lower
+ chest.  There is possible right apical pneumothorax.  Superiorly, the lungs
+ are clear of consolidation.  Cardiac silhouette is within normal limits. 
+ Osseous and soft tissue structures are unremarkable.
+ 
+ IMPRESSION:  No significant interval change with bilateral pleural effusions
+ with right pigtail catheter in the lower chest.  Possible small right apical
+ pneumothorax."
+10003400_episode1_timeseries.csv,0,32128372,0,"FINAL REPORT
+ INDICATION:  ___ year old woman  // Interval change
+ 
+ COMPARISON:  Radiographs from ___
+ 
+ IMPRESSION: 
+ 
+ Support lines and tubes are unchanged in position.  There is unchanged
+ cardiomegaly.  There are bilateral effusions, left greater than right.  There
+ is a persistent left retrocardiac opacity.  There is a persistent small right
+ apical pneumothorax, unchanged."
+10003400_episode2_timeseries.csv,0,34577403,1,"FINAL REPORT
+ INDICATION:  ___ year old woman  // Interval change
+ 
+ COMPARISON:  Radiographs from ___
+ 
+ IMPRESSION: 
+ 
+ Support lines and tubes are unchanged in position.  There is unchanged
+ cardiomegaly.  There are bilateral effusions, left greater than right.  There
+ is a persistent left retrocardiac opacity.  There is a persistent small right
+ apical pneumothorax, unchanged."
+10010471_episode1_timeseries.csv,0,32119961,1,"FINAL REPORT
+ INDICATION:  ___ year old woman with questionable right sided PNA based on
+ outside hospital CXR  // rule out PNA
+ 
+ TECHNIQUE:  Chest PA and lateral
+ 
+ COMPARISON:  ___
+ 
+ FINDINGS: 
+ 
+ There are persisting small to moderate bilateral pleural effusions with
+ subjacent atelectasis as well as pulmonary vascular engorgement and mild
+ interstitial septal thickening.  The right infrahilar opacity is unchanged.
+ 
+ There is enlargement of the cardiac silhouette, unchanged.  Calcification of
+ the aortic arch is present.
+ 
+ IMPRESSION: 
+ 
+ Findings are suggestive of pulmonary edema.
+ 
+ Persisting right infrahilar opacity."
+10010867_episode1_timeseries.csv,0,39880770,0,"FINAL REPORT
+ EXAMINATION:  CHEST (PORTABLE AP)
+ 
+ INDICATION:  ___F single car mvc, +etoh/marijuana, ___ ___ intubated SAH w/
+ C7 facet fx,right hemothorax s/p R pigtail  // interval assesment     interval
+ assesment
+ 
+ IMPRESSION: 
+ 
+ Comparison to ___, 20:36.  No relevant change is noted. The
+ monitoring and support devices, including the right chest tube and the
+ endotracheal tube are in stable correct position.  Moderate cardiomegaly
+ persists.  No pneumothorax.  Unchanged right pleural effusion and left
+ retrocardiac atelectasis P"
+10014729_episode1_timeseries.csv,0,33558396,0,"FINAL REPORT
+ STUDY:  PA and lateral chest ___.
+ 
+ CLINICAL HISTORY:  ___-year-old woman with VATS decortication surgery. 
+ Evaluate for pneumothorax or pleural effusions.
+ 
+ FINDINGS:  Comparison is made to previous study from ___.
+ 
+ There is again seen a right-sided PICC line and left-sided chest tubes which
+ are unchanged in position.  There remains a small left apical pneumothorax. 
+ There is again seen some consolidation at the left lung base with prominence
+ of the pulmonary vascular markings throughout the left lung.  The right lung
+ appears relatively clear.  No pneumothorax on the right side is seen.  There
+ has been improved aeration of the atelectasis at the right lung base."
+10018328_episode1_timeseries.csv,0,31269608,0,"FINAL REPORT
+ EXAMINATION:  CHEST (PORTABLE AP)
+ 
+ INDICATION:  ___ year old woman s/p Coil embolization of L ICA/PCOMM neck
+ aneurysm w/ + hemopericardicum, hemothorax,   mediastinal hematoma  // Assess
+ for worsening effusions     Assess for worsening effusions
+ 
+ IMPRESSION: 
+ 
+ Heart size is enlarged.  Mediastinum is overall unchanged although mildly
+ enlarged most likely due to a adjacent area of atelectasis.  Large bilateral
+ pleural effusions are unchanged.  There is no pneumothorax."
+10019777_episode1_timeseries.csv,0,34578020,0,"FINAL REPORT
+ INDICATION:  History: ___M with hematemesis status post ERCP
+ 
+ TECHNIQUE:  Supine AP view of the chest
+ 
+ COMPARISON:  ___ at 15:49
+ 
+ FINDINGS: 
+ 
+ There has been interval placement of an endotracheal tube with tip terminating
+ approximately 2.2 cm from the carina.  Enteric tube is noted with tip coursing
+ below the left hemidiaphragm, into the stomach with tip off the inferior
+ borders of the film.  Cardiac and mediastinal contours are unchanged. There is
+ mild upper zone vascular redistribution with crowding of bronchovascular
+ structures, likely related to supine AP positioning and low lung volumes. 
+ Patchy opacities in the right mid lung field and right lung base may reflect
+ areas of aspiration and/or atelectasis.  No pleural effusion or large
+ pneumothorax is detected on this supine exam.  There are no acute osseous
+ abnormalities.
+ 
+ IMPRESSION:
+ 
+ 
+ 1. Endotracheal tube is low lying, turning approximately 2.2 cm from the
+ carina, and can be withdrawn by 1 cm for optimal positioning.
+ 2. Enteric tube in standard position.
+ 3. Low lung volumes with patchy right mid and lower lung field opacities,
+ possibly due to aspiration and/or atelectasis."
+10021487_episode1_timeseries.csv,0,38197705,0,"FINAL REPORT
+ CHEST RADIOGRAPH PERFORMED ON ___
+ 
+ COMPARISON:  ___.
+ 
+ CLINICAL HISTORY:  Recent MVC with ileocecectomy and IR drain placement for
+ hepatic necrosis, assess for cause of fever and abdominal pain.
+ 
+ FINDINGS:  PA and lateral views of the chest were obtained.  Since the prior
+ exam, there has been no significant change.  The right pleural effusion with
+ right basal atelectasis is essentially stable.  An air-fluid level in the
+ right upper quadrant corresponds with a collection in the right hepatic lobe,
+ better assessed on the prior CT scan.  The left lung remains clear.  No
+ definite signs of new consolidation.  No pulmonary edema.  Overall,
+ cardiomediastinal silhouette appears stable.  Bony structures are intact.
+ 
+ IMPRESSION:  No significant change with stable right pleural effusion with
+ basilar atelectasis and air-fluid level in the right upper quadrant compatible
+ with known right hepatic lobe collection."
+10038999_episode1_timeseries.csv,0,39711498,0,"FINAL REPORT
+ INDICATION:  This is a ___ yoM with a PMH significant for developmental mental
+ delay, seizure disorder, and blindness who is being admitted to the CCU
+ following pericardial drainage for a moderate to large pericardial effusion.
+ Currently the patient is hemodynamically stable with drain in place pending
+ extubation and f/u investigation regarding the etiology of his pericardial
+ effusion.  // ET tube placement
+ 
+ TECHNIQUE:  Chest PA and lateral
+ 
+ COMPARISON:  ___
+ 
+ FINDINGS: 
+ 
+ ET tube in situ with the tip just above the medial clavicles approximately 37
+ mm proximal to the carina.  Right-sided PICC line in situ with the tip in the
+ mid to distal SVC.  No pneumothorax.  NG tube in situ coursing out of sight
+ inferiorly.  Bilateral pulmonary venous congestion.  Left lower lobe
+ atelectasis with a small associated effusion.  Mild right basal atelectasis
+ with a suspected small effusion.
+ 
+ IMPRESSION: 
+ 
+ No significant interval change."

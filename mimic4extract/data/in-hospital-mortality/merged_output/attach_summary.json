@@ -1,0 +1,17 @@
+{
+  "train": {
+    "total": 34,
+    "matched": 16,
+    "out_csv": "merged_output\\train_with_report.csv"
+  },
+  "val": {
+    "total": 12,
+    "matched": 8,
+    "out_csv": "merged_output\\val_with_report.csv"
+  },
+  "test": {
+    "total": 11,
+    "matched": 10,
+    "out_csv": "merged_output\\test_with_report.csv"
+  }
+}

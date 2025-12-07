@@ -99,6 +99,8 @@ class Discretizer:
             if t > max_hours + eps:
                 continue
             bin_id = int(t / self._timestep - eps)
+            print(f"DEBUG: t={t}, timestep={self._timestep}, bin_id={bin_id}, N_bins={N_bins}, max_hours={max_hours}")
+            print(f"DEBUG: Calculation: t/timestep={t/self._timestep}, minus eps={t/self._timestep - eps}")
             assert 0 <= bin_id < N_bins
 
             for j in range(1, len(row)):
@@ -275,7 +277,7 @@ def ehr_funcs(args):
     discretizer = Discretizer(timestep=float(args.timestep),
                               store_masks=True,
                               impute_strategy='previous',
-                              start_time='zero',
+                              start_time='relative',
                               config_path=f'src/data/resources/discretizer_config.json')
 
     discretizer_header = discretizer.transform(read_timeseries(args))[1].split(',')
@@ -285,14 +287,14 @@ def ehr_funcs(args):
     normalizer_state = args.normalizer_state
     if normalizer_state is None:
         if args.task == 'mortality':
-            normalizer_state = 'ihm_ts{}.input_str:previous.start_time:zero.normalizer'.format(args.timestep)
+            normalizer_state = 'ihm_ts{}.normalizer'.format(args.timestep)
         elif args.task == 'decompensation':
-            normalizer_state = 'decomp_ts{}.input_str:previous.n1e5.start_time:zero.normalizer'.format(args.timestep)
+            normalizer_state = 'decomp_ts{}.normalizer'.format(args.timestep)
         elif args.task == 'length-of-stay':
-            normalizer_state = 'los_ts{}.input_str:previous.start_time:zero.n5e4.normalizer'.format(args.timestep)
+            normalizer_state = 'los_ts{}.normalizer'.format(args.timestep)
         else:
-            normalizer_state = 'ph_ts{}.input_str:previous.start_time:zero.normalizer'.format(args.timestep)
-        normalizer_state = os.path.join('MedMod/src/data/resources', normalizer_state)
+            normalizer_state = 'ph_ts{}.normalizer'.format(args.timestep)
+        normalizer_state = os.path.join('./src/data/resources', normalizer_state)
     normalizer.load_params(normalizer_state)
 
     return discretizer, normalizer

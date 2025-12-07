@@ -168,8 +168,32 @@ class ALIGNTrainer(pl.LightningModule):
         self.log("train_loss", loss, on_epoch= True,on_step=True)
         
         return loss
-
-
+    
+    def test_step(self, batch, batch_idx):
+        mode = 'test'
+        
+        ehr, cxr, _, _, seq_lengths, _ = batch
+        
+        # Convert to tensors and move to device (following the pattern from examples)
+        ehr = torch.from_numpy(ehr).float()
+        ehr = ehr.to(self.device)
+        cxr = cxr.to(self.device)  # Assuming cxr is already a tensor from dataloader
+        
+        # Forward pass
+        embeddings = self.model(cxr, ehr, seq_lengths)
+        
+        # Compute contrastive loss
+        loss = self.criterion(embeddings['cxr'], embeddings['ehr'])
+        
+        # Log loss
+        # self.log(mode + '_loss', loss, on_step=False, on_epoch=True)
+        
+        # Return dict with loss and embeddings (detached for memory efficiency)
+        return {
+            'loss': loss,
+            'cxr_embeddings': embeddings['cxr'].detach().cpu(),
+            'ehr_embeddings': embeddings['ehr'].detach().cpu()
+        }
 
     def configure_optimizers(self):
 
@@ -306,11 +330,15 @@ def train(model, args, train_loader, **kwargs):
 
 
 # Call this function if doing test without training
-def test(model, args, test_loader, **kwargs):
+def test(model, args, test_loader, trainer=None, **kwargs):
+    if trainer:
+        trainer.test(model, test_loader)
+        return trainer 
+
     if 'logger' not in kwargs:
-        trainer = pl.Trainer(default_root_dir=os.path.join(args.save_dir))
+        trainer = pl.Trainer(default_root_dir=os.path.join(args.save_dir), logger=None)
     else:
-        trainer = pl.Trainer(default_root_dir=os.path.join(args.save_dir), logger=logger)
+        trainer = pl.Trainer(default_root_dir=os.path.join(args.save_dir), logger=None)
     
     trainer.test(model, test_loader)
     

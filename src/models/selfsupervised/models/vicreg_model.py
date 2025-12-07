@@ -288,11 +288,15 @@ def train(model, args, train_loader, val_loader, **kwargs):
 
 
 # Call this function if doing test without training
-def test(model, args, test_loader, **kwargs):
+def test(model, args, test_loader, trainer=None, **kwargs):
+    if trainer:
+        trainer.test(model, test_loader)
+    
+    return trainer 
     if 'logger' not in kwargs:
         trainer = pl.Trainer(default_root_dir=os.path.join(args.save_dir))
     else:
-        trainer = pl.Trainer(default_root_dir=os.path.join(args.save_dir), logger=logger)
+        trainer = pl.Trainer(default_root_dir=os.path.join(args.save_dir) )
     
     trainer.test(model, test_loader)
     

@@ -438,6 +438,7 @@ def train(model, args, train_loader, val_loader, **kwargs):
     model_parameters = count_parameters(model)
     print("Model parameters: ", model_parameters)
     trainer.fit(model, train_loader, val_loader)
+    trainer.test(model, test_loader)
         
     return trainer
 
@@ -448,7 +449,7 @@ def test(model, args, test_loader, **kwargs):
         trainer = pl.Trainer(default_root_dir=os.path.join(args.save_dir))
     else:
         logger = kwargs['logger']
-        trainer = pl.Trainer(default_root_dir=os.path.join(args.save_dir), logger=logger)
+        trainer = pl.Trainer(default_root_dir=os.path.join(args.save_dir) )
     
     trainer.test(model, test_loader)
     
